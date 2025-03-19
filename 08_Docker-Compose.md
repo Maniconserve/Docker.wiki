@@ -1,5 +1,3 @@
-# Docker Compose
-
 ## Introduction
 Docker Compose is a tool for defining and running multi-container Docker applications using a single configuration file (`docker-compose.yml`). It simplifies the management of interdependent services, making it easier to deploy, configure, and scale applications.
 
