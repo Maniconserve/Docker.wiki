@@ -1,4 +1,4 @@
-**Docker networking enables communication between containers and between containers and the external world.**
+**Docker networking enables communication between containers and the external world.**
 
 There are three types of networking in Docker:  
 
